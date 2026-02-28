@@ -1,0 +1,23 @@
+# Build output
+/target/
+
+# Cargo lock is often committed for binaries; uncomment to ignore
+# Cargo.lock
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local env (if you ever add .env for dev)
+.env
+.env.local
+
+# Logs (daemon writes to ~/.burrow by default; ignore if running from repo)
+*.log
